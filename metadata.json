@@ -1,0 +1,6 @@
+{
+  "name": "Online Certificate Generator",
+  "description": "A Liquid Glass credential studio for designing, issuing, verifying, and downloading print-ready A4 PDF certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
